@@ -25,3 +25,11 @@ __pycache__/
 *.tfplan
 apply-*.log
 IAM-CONCEPTS.md
+
+# Private study material for defending the article. Same treatment as
+# IAM-CONCEPTS.md: not part of the published repo.
+LAB-COURSE.md
+LAB-COURSE-LOG.md
+
+.DS_Store
+.obsidian/
